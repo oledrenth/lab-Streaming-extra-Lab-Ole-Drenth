@@ -1,0 +1,29 @@
+[producer] sent=56 delivered=56 failed=0 topic=venv.raw
+[consumer] ===== summary =====
+[consumer] mode=strict consumed=56 valid=30 repaired=0 dlq=26
+[consumer]   dlq reason wrong_type           8
+[consumer]   dlq reason unexpected_fields    5
+[consumer]   dlq reason missing              5
+[consumer]   dlq reason null                 3
+[consumer]   dlq reason negative             3
+[consumer]   dlq reason invalid_json         3
+[consumer]   dlq reason empty                1
+[consumer] ===== summary =====
+[consumer] mode=lenient consumed=56 valid=30 repaired=7 dlq=19
+[consumer]   dlq reason null                 3
+[consumer]   dlq reason negative             3
+[consumer]   dlq reason wrong_type           3
+[consumer]   dlq reason missing              3
+[consumer]   dlq reason invalid_json         3
+[consumer]   dlq reason duplicate_route      3
+[consumer]   dlq reason empty                1
+===== venv.strict.valid (30 messages) =====
+===== venv.strict.dlq (26 messages) =====
+===== venv.lenient.valid (30 messages) =====
+===== venv.lenient.repaired (7 messages) =====
+===== venv.lenient.dlq (19 messages) =====
+strict.valid docker=3d32a348000b1bba632014b994a8ac6a venv=3d32a348000b1bba632014b994a8ac6a IDENTICAL
+strict.dlq docker=0704277381fa4295be111af6d9f77b6f venv=0704277381fa4295be111af6d9f77b6f IDENTICAL
+lenient.valid docker=3d32a348000b1bba632014b994a8ac6a venv=3d32a348000b1bba632014b994a8ac6a IDENTICAL
+lenient.repaired docker=f206881e82672cc54c0a5dddc8106b6d venv=f206881e82672cc54c0a5dddc8106b6d IDENTICAL
+lenient.dlq docker=33cd577b1a9a6fc0a98bfcdb9cb974ee venv=33cd577b1a9a6fc0a98bfcdb9cb974ee IDENTICAL

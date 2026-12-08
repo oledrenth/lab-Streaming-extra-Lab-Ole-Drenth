@@ -1,0 +1,67 @@
+[consumer] mode=lenient group=dq-lenient input=flights.raw -> {'valid': 'flights.lenient.valid', 'repaired': 'flights.lenient.repaired', 'dlq': 'flights.lenient.dlq'}
+[consumer] offset   0 -> valid    
+[consumer] offset   1 -> repaired ["normalised:ORIGIN_COUNTRY_NAME:'croatia'->'Croatia'", "coerced:count:'1'->1"]
+[consumer] offset   2 -> repaired ['dropped_fields:extra']
+[consumer] offset   3 -> dlq      ['null:ORIGIN_COUNTRY_NAME']
+[consumer] offset   4 -> dlq      ['negative:count']
+[consumer] offset   5 -> dlq      ['wrong_type:count:str']
+[consumer] offset   6 -> valid    
+[consumer] offset   7 -> dlq      ['missing:DEST_COUNTRY_NAME']
+[consumer] offset   8 -> dlq      ['invalid_json']
+[consumer] offset   9 -> valid    
+[consumer] offset  10 -> repaired ['flattened:route']
+[consumer] offset  11 -> dlq      ['null:count']
+[consumer] offset  12 -> valid    
+[consumer] offset  13 -> repaired ["coerced:count:'39'->39"]
+[consumer] offset  14 -> dlq      ['empty:DEST_COUNTRY_NAME']
+[consumer] offset  15 -> valid    
+[consumer] offset  16 -> valid    
+[consumer] offset  17 -> repaired ['dropped_fields:note']
+[consumer] offset  18 -> dlq      ['missing:count']
+[consumer] offset  19 -> valid    
+[consumer] offset  20 -> valid    
+[consumer] offset  21 -> valid    
+[consumer] offset  22 -> valid    
+[consumer] offset  23 -> repaired ["coerced:count:'12'->12"]
+[consumer] offset  24 -> valid    
+[consumer] offset  25 -> valid    
+[consumer] offset  26 -> valid    
+[consumer] offset  27 -> valid    
+[consumer] offset  28 -> valid    
+[consumer] offset  29 -> valid    
+[consumer] offset  30 -> valid    
+[consumer] offset  31 -> valid    
+[consumer] offset  32 -> dlq      ['wrong_type:count:str']
+[consumer] offset  33 -> valid    
+[consumer] offset  34 -> valid    
+[consumer] offset  35 -> valid    
+[consumer] offset  36 -> valid    
+[consumer] offset  37 -> valid    
+[consumer] offset  38 -> dlq      ['negative:count']
+[consumer] offset  39 -> valid    
+[consumer] offset  40 -> repaired ["coerced:count:'7140'->7140"]
+[consumer] offset  41 -> valid    
+[consumer] offset  42 -> dlq      ['null:count']
+[consumer] offset  43 -> valid    
+[consumer] offset  44 -> dlq      ['wrong_type:count:str']
+[consumer] offset  45 -> valid    
+[consumer] offset  46 -> dlq      ['duplicate_route:first_at_offset_45']
+[consumer] offset  47 -> valid    
+[consumer] offset  48 -> dlq      ['duplicate_route:first_at_offset_47']
+[consumer] offset  49 -> dlq      ['missing:count']
+[consumer] offset  50 -> dlq      ['invalid_json']
+[consumer] offset  51 -> dlq      ['invalid_json']
+[consumer] offset  52 -> valid    
+[consumer] offset  53 -> dlq      ['duplicate_route:first_at_offset_52']
+[consumer] offset  54 -> valid    
+[consumer] offset  55 -> dlq      ['negative:count']
+
+[consumer] ===== summary =====
+[consumer] mode=lenient consumed=56 valid=30 repaired=7 dlq=19
+[consumer]   dlq reason null                 3
+[consumer]   dlq reason negative             3
+[consumer]   dlq reason wrong_type           3
+[consumer]   dlq reason missing              3
+[consumer]   dlq reason invalid_json         3
+[consumer]   dlq reason duplicate_route      3
+[consumer]   dlq reason empty                1

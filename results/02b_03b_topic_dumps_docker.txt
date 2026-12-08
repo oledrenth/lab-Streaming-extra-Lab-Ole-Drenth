@@ -1,0 +1,175 @@
+===== flights.raw (56 messages) =====
+  0 | {"ORIGIN_COUNTRY_NAME":"Romania","DEST_COUNTRY_NAME":"United States","count":15}
+  1 | {"ORIGIN_COUNTRY_NAME":"croatia","DEST_COUNTRY_NAME":"United States","count":"1"}
+  2 | {"ORIGIN_COUNTRY_NAME":"Ireland","DEST_COUNTRY_NAME":"United States","count":344,"extra":"legacy"}
+  3 | {"ORIGIN_COUNTRY_NAME":null,"DEST_COUNTRY_NAME":"United States","count":62}
+  4 | {"ORIGIN_COUNTRY_NAME":"United States","DEST_COUNTRY_NAME":"Egypt","count":-15}
+  5 | {"ORIGIN_COUNTRY_NAME":"India","DEST_COUNTRY_NAME":"United States","count":"sixty-two"}
+  6 | {"ORIGIN_COUNTRY_NAME":"Singapore","DEST_COUNTRY_NAME":"United States","count":1}
+  7 | {"ORIGIN_COUNTRY_NAME":"Grenada","count":62}
+  8 | THIS_IS_NOT_JSON
+  9 | {"ORIGIN_COUNTRY_NAME":"United States","DEST_COUNTRY_NAME":"Costa Rica","count":588}
+ 10 | {"route":{"from":"United States","to":"Senegal"},"count":40}
+ 11 | {"ORIGIN_COUNTRY_NAME":"United States","DEST_COUNTRY_NAME":"Moldova","count":null}
+ 12 | {"ORIGIN_COUNTRY_NAME":"Sint Maarten","DEST_COUNTRY_NAME":"United States","count":325}
+ 13 | {"ORIGIN_COUNTRY_NAME":"Marshall Islands","DEST_COUNTRY_NAME":"United States","count":"39"}
+ 14 | {"ORIGIN_COUNTRY_NAME":"United States","DEST_COUNTRY_NAME":"","count":64}
+ 15 | {"ORIGIN_COUNTRY_NAME":"United States","DEST_COUNTRY_NAME":"Malta","count":1}
+ 16 | {"ORIGIN_COUNTRY_NAME":"United States","DEST_COUNTRY_NAME":"Anguilla","count":0}
+ 17 | {"ORIGIN_COUNTRY_NAME":"Paraguay","DEST_COUNTRY_NAME":"United States","count":6,"note":"estimated"}
+ 18 | {"ORIGIN_COUNTRY_NAME":"United States","DEST_COUNTRY_NAME":"Algeria"}
+ 19 | {"ORIGIN_COUNTRY_NAME":"United States","DEST_COUNTRY_NAME":"Turks and Caicos Islands","count":230}
+ 20 | {"ORIGIN_COUNTRY_NAME":"Gibraltar","DEST_COUNTRY_NAME":"United States","count":1}
+ 21 | {"ORIGIN_COUNTRY_NAME":"United States","DEST_COUNTRY_NAME":"Italy","count":382}
+ 22 | {"ORIGIN_COUNTRY_NAME":"Russia","DEST_COUNTRY_NAME":"United States","count":161}
+ 23 | {"ORIGIN_COUNTRY_NAME":"United States","DEST_COUNTRY_NAME":"Pakistan","count":"12"}
+ 24 | {"ORIGIN_COUNTRY_NAME":"Netherlands","DEST_COUNTRY_NAME":"United States","count":660}
+ 25 | {"ORIGIN_COUNTRY_NAME":"United States","DEST_COUNTRY_NAME":"Iceland","count":181}
+ 26 | {"ORIGIN_COUNTRY_NAME":"United States","DEST_COUNTRY_NAME":"Marshall Islands","count":42}
+ 27 | {"ORIGIN_COUNTRY_NAME":"United States","DEST_COUNTRY_NAME":"Luxembourg","count":155}
+ 28 | {"ORIGIN_COUNTRY_NAME":"United States","DEST_COUNTRY_NAME":"Honduras","count":362}
+ 29 | {"ORIGIN_COUNTRY_NAME":"United States","DEST_COUNTRY_NAME":"The Bahamas","count":955}
+ 30 | {"ORIGIN_COUNTRY_NAME":"Senegal","DEST_COUNTRY_NAME":"United States","count":42}
+ 31 | {"ORIGIN_COUNTRY_NAME":"United States","DEST_COUNTRY_NAME":"El Salvador","count":561}
+ 32 | {"ORIGIN_COUNTRY_NAME":"United States","DEST_COUNTRY_NAME":"Samoa","count":"twenty-five"}
+ 33 | {"ORIGIN_COUNTRY_NAME":"Angola","DEST_COUNTRY_NAME":"United States","count":13}
+ 34 | {"ORIGIN_COUNTRY_NAME":"United States","DEST_COUNTRY_NAME":"Switzerland","count":294}
+ 35 | {"ORIGIN_COUNTRY_NAME":"United States","DEST_COUNTRY_NAME":"Sint Maarten","count":325}
+ 36 | {"ORIGIN_COUNTRY_NAME":"United States","DEST_COUNTRY_NAME":"Hong Kong","count":332}
+ 37 | {"ORIGIN_COUNTRY_NAME":"United States","DEST_COUNTRY_NAME":"United States","count":370002}
+ 38 | {"ORIGIN_COUNTRY_NAME":"United States","DEST_COUNTRY_NAME":"United States","count":-370002}
+ 39 | {"ORIGIN_COUNTRY_NAME":"Mexico","DEST_COUNTRY_NAME":"United States","count":7140}
+ 40 | {"ORIGIN_COUNTRY_NAME":"United States","DEST_COUNTRY_NAME":"Mexico","count":"7140"}
+ 41 | {"ORIGIN_COUNTRY_NAME":"France","DEST_COUNTRY_NAME":"United States","count":952}
+ 42 | {"ORIGIN_COUNTRY_NAME":"France","DEST_COUNTRY_NAME":"United States","count":null}
+ 43 | {"ORIGIN_COUNTRY_NAME":"Germany","DEST_COUNTRY_NAME":"United States","count":1336}
+ 44 | {"ORIGIN_COUNTRY_NAME":"Germany","DEST_COUNTRY_NAME":"United States","count":"one thousand"}
+ 45 | {"ORIGIN_COUNTRY_NAME":"Japan","DEST_COUNTRY_NAME":"United States","count":1496}
+ 46 | {"ORIGIN_COUNTRY_NAME":"Japan","DEST_COUNTRY_NAME":"United States","count":1496,"schema_version":2}
+ 47 | {"ORIGIN_COUNTRY_NAME":"Canada","DEST_COUNTRY_NAME":"United States","count":8483}
+ 48 | {"ORIGIN_COUNTRY_NAME":"Canada","DEST_COUNTRY_NAME":"United States","count":8483,"source":"manual"}
+ 49 | {"ORIGIN_COUNTRY_NAME":"Canada","DEST_COUNTRY_NAME":"United States"}
+ 50 | {"ORIGIN_COUNTRY_NAME":"Italy","DEST_COUNTRY_NAME":"United States","count":438
+ 51 | BROKEN_JSON_LINE
+ 52 | {"ORIGIN_COUNTRY_NAME":"Brazil","DEST_COUNTRY_NAME":"United States","count":619}
+ 53 | {"ORIGIN_COUNTRY_NAME":"Brazil","DEST_COUNTRY_NAME":"United States","count":"619 "}
+ 54 | {"ORIGIN_COUNTRY_NAME":"United Kingdom","DEST_COUNTRY_NAME":"United States","count":1970}
+ 55 | {"ORIGIN_COUNTRY_NAME":"United Kingdom","DEST_COUNTRY_NAME":"United States","count":-1970}
+===== flights.strict.valid (30 messages) =====
+  0 | {"ORIGIN_COUNTRY_NAME": "Romania", "DEST_COUNTRY_NAME": "United States", "count": 15}
+  1 | {"ORIGIN_COUNTRY_NAME": "Singapore", "DEST_COUNTRY_NAME": "United States", "count": 1}
+  2 | {"ORIGIN_COUNTRY_NAME": "United States", "DEST_COUNTRY_NAME": "Costa Rica", "count": 588}
+  3 | {"ORIGIN_COUNTRY_NAME": "Sint Maarten", "DEST_COUNTRY_NAME": "United States", "count": 325}
+  4 | {"ORIGIN_COUNTRY_NAME": "United States", "DEST_COUNTRY_NAME": "Malta", "count": 1}
+  5 | {"ORIGIN_COUNTRY_NAME": "United States", "DEST_COUNTRY_NAME": "Anguilla", "count": 0}
+  6 | {"ORIGIN_COUNTRY_NAME": "United States", "DEST_COUNTRY_NAME": "Turks and Caicos Islands", "count": 230}
+  7 | {"ORIGIN_COUNTRY_NAME": "Gibraltar", "DEST_COUNTRY_NAME": "United States", "count": 1}
+  8 | {"ORIGIN_COUNTRY_NAME": "United States", "DEST_COUNTRY_NAME": "Italy", "count": 382}
+  9 | {"ORIGIN_COUNTRY_NAME": "Russia", "DEST_COUNTRY_NAME": "United States", "count": 161}
+ 10 | {"ORIGIN_COUNTRY_NAME": "Netherlands", "DEST_COUNTRY_NAME": "United States", "count": 660}
+ 11 | {"ORIGIN_COUNTRY_NAME": "United States", "DEST_COUNTRY_NAME": "Iceland", "count": 181}
+ 12 | {"ORIGIN_COUNTRY_NAME": "United States", "DEST_COUNTRY_NAME": "Marshall Islands", "count": 42}
+ 13 | {"ORIGIN_COUNTRY_NAME": "United States", "DEST_COUNTRY_NAME": "Luxembourg", "count": 155}
+ 14 | {"ORIGIN_COUNTRY_NAME": "United States", "DEST_COUNTRY_NAME": "Honduras", "count": 362}
+ 15 | {"ORIGIN_COUNTRY_NAME": "United States", "DEST_COUNTRY_NAME": "The Bahamas", "count": 955}
+ 16 | {"ORIGIN_COUNTRY_NAME": "Senegal", "DEST_COUNTRY_NAME": "United States", "count": 42}
+ 17 | {"ORIGIN_COUNTRY_NAME": "United States", "DEST_COUNTRY_NAME": "El Salvador", "count": 561}
+ 18 | {"ORIGIN_COUNTRY_NAME": "Angola", "DEST_COUNTRY_NAME": "United States", "count": 13}
+ 19 | {"ORIGIN_COUNTRY_NAME": "United States", "DEST_COUNTRY_NAME": "Switzerland", "count": 294}
+ 20 | {"ORIGIN_COUNTRY_NAME": "United States", "DEST_COUNTRY_NAME": "Sint Maarten", "count": 325}
+ 21 | {"ORIGIN_COUNTRY_NAME": "United States", "DEST_COUNTRY_NAME": "Hong Kong", "count": 332}
+ 22 | {"ORIGIN_COUNTRY_NAME": "United States", "DEST_COUNTRY_NAME": "United States", "count": 370002}
+ 23 | {"ORIGIN_COUNTRY_NAME": "Mexico", "DEST_COUNTRY_NAME": "United States", "count": 7140}
+ 24 | {"ORIGIN_COUNTRY_NAME": "France", "DEST_COUNTRY_NAME": "United States", "count": 952}
+ 25 | {"ORIGIN_COUNTRY_NAME": "Germany", "DEST_COUNTRY_NAME": "United States", "count": 1336}
+ 26 | {"ORIGIN_COUNTRY_NAME": "Japan", "DEST_COUNTRY_NAME": "United States", "count": 1496}
+ 27 | {"ORIGIN_COUNTRY_NAME": "Canada", "DEST_COUNTRY_NAME": "United States", "count": 8483}
+ 28 | {"ORIGIN_COUNTRY_NAME": "Brazil", "DEST_COUNTRY_NAME": "United States", "count": 619}
+ 29 | {"ORIGIN_COUNTRY_NAME": "United Kingdom", "DEST_COUNTRY_NAME": "United States", "count": 1970}
+===== flights.strict.dlq (26 messages) =====
+  0 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"croatia\",\"DEST_COUNTRY_NAME\":\"United States\",\"count\":\"1\"}", "errors": ["wrong_type:count:str"], "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 1, "mode": "strict", "processed_at": "2026-12-08T10:18:57.545319+00:00"}}
+  1 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"Ireland\",\"DEST_COUNTRY_NAME\":\"United States\",\"count\":344,\"extra\":\"legacy\"}", "errors": ["unexpected_fields:extra"], "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 2, "mode": "strict", "processed_at": "2026-12-08T10:18:58.529946+00:00"}}
+  2 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":null,\"DEST_COUNTRY_NAME\":\"United States\",\"count\":62}", "errors": ["null:ORIGIN_COUNTRY_NAME"], "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 3, "mode": "strict", "processed_at": "2026-12-08T10:18:58.532477+00:00"}}
+  3 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"United States\",\"DEST_COUNTRY_NAME\":\"Egypt\",\"count\":-15}", "errors": ["negative:count"], "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 4, "mode": "strict", "processed_at": "2026-12-08T10:18:58.534741+00:00"}}
+  4 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"India\",\"DEST_COUNTRY_NAME\":\"United States\",\"count\":\"sixty-two\"}", "errors": ["wrong_type:count:str"], "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 5, "mode": "strict", "processed_at": "2026-12-08T10:18:58.536724+00:00"}}
+  5 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"Grenada\",\"count\":62}", "errors": ["missing:DEST_COUNTRY_NAME"], "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 7, "mode": "strict", "processed_at": "2026-12-08T10:18:58.541287+00:00"}}
+  6 | {"raw": "THIS_IS_NOT_JSON", "errors": ["invalid_json"], "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 8, "mode": "strict", "processed_at": "2026-12-08T10:18:58.543862+00:00"}}
+  7 | {"raw": "{\"route\":{\"from\":\"United States\",\"to\":\"Senegal\"},\"count\":40}", "errors": ["missing:ORIGIN_COUNTRY_NAME", "missing:DEST_COUNTRY_NAME", "unexpected_fields:route"], "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 10, "mode": "strict", "processed_at": "2026-12-08T10:18:58.547550+00:00"}}
+  8 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"United States\",\"DEST_COUNTRY_NAME\":\"Moldova\",\"count\":null}", "errors": ["null:count"], "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 11, "mode": "strict", "processed_at": "2026-12-08T10:18:58.549259+00:00"}}
+  9 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"Marshall Islands\",\"DEST_COUNTRY_NAME\":\"United States\",\"count\":\"39\"}", "errors": ["wrong_type:count:str"], "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 13, "mode": "strict", "processed_at": "2026-12-08T10:18:58.553063+00:00"}}
+ 10 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"United States\",\"DEST_COUNTRY_NAME\":\"\",\"count\":64}", "errors": ["empty:DEST_COUNTRY_NAME"], "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 14, "mode": "strict", "processed_at": "2026-12-08T10:18:58.555045+00:00"}}
+ 11 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"Paraguay\",\"DEST_COUNTRY_NAME\":\"United States\",\"count\":6,\"note\":\"estimated\"}", "errors": ["unexpected_fields:note"], "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 17, "mode": "strict", "processed_at": "2026-12-08T10:18:58.560290+00:00"}}
+ 12 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"United States\",\"DEST_COUNTRY_NAME\":\"Algeria\"}", "errors": ["missing:count"], "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 18, "mode": "strict", "processed_at": "2026-12-08T10:18:58.562113+00:00"}}
+ 13 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"United States\",\"DEST_COUNTRY_NAME\":\"Pakistan\",\"count\":\"12\"}", "errors": ["wrong_type:count:str"], "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 23, "mode": "strict", "processed_at": "2026-12-08T10:18:58.570112+00:00"}}
+ 14 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"United States\",\"DEST_COUNTRY_NAME\":\"Samoa\",\"count\":\"twenty-five\"}", "errors": ["wrong_type:count:str"], "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 32, "mode": "strict", "processed_at": "2026-12-08T10:18:58.587401+00:00"}}
+ 15 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"United States\",\"DEST_COUNTRY_NAME\":\"United States\",\"count\":-370002}", "errors": ["negative:count"], "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 38, "mode": "strict", "processed_at": "2026-12-08T10:18:58.600001+00:00"}}
+ 16 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"United States\",\"DEST_COUNTRY_NAME\":\"Mexico\",\"count\":\"7140\"}", "errors": ["wrong_type:count:str"], "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 40, "mode": "strict", "processed_at": "2026-12-08T10:18:58.604316+00:00"}}
+ 17 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"France\",\"DEST_COUNTRY_NAME\":\"United States\",\"count\":null}", "errors": ["null:count"], "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 42, "mode": "strict", "processed_at": "2026-12-08T10:18:58.608166+00:00"}}
+ 18 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"Germany\",\"DEST_COUNTRY_NAME\":\"United States\",\"count\":\"one thousand\"}", "errors": ["wrong_type:count:str"], "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 44, "mode": "strict", "processed_at": "2026-12-08T10:18:58.611838+00:00"}}
+ 19 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"Japan\",\"DEST_COUNTRY_NAME\":\"United States\",\"count\":1496,\"schema_version\":2}", "errors": ["unexpected_fields:schema_version"], "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 46, "mode": "strict", "processed_at": "2026-12-08T10:18:58.615586+00:00"}}
+ 20 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"Canada\",\"DEST_COUNTRY_NAME\":\"United States\",\"count\":8483,\"source\":\"manual\"}", "errors": ["unexpected_fields:source"], "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 48, "mode": "strict", "processed_at": "2026-12-08T10:18:58.619383+00:00"}}
+ 21 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"Canada\",\"DEST_COUNTRY_NAME\":\"United States\"}", "errors": ["missing:count"], "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 49, "mode": "strict", "processed_at": "2026-12-08T10:18:58.621668+00:00"}}
+ 22 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"Italy\",\"DEST_COUNTRY_NAME\":\"United States\",\"count\":438", "errors": ["invalid_json"], "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 50, "mode": "strict", "processed_at": "2026-12-08T10:18:58.623555+00:00"}}
+ 23 | {"raw": "BROKEN_JSON_LINE", "errors": ["invalid_json"], "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 51, "mode": "strict", "processed_at": "2026-12-08T10:18:58.625240+00:00"}}
+ 24 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"Brazil\",\"DEST_COUNTRY_NAME\":\"United States\",\"count\":\"619 \"}", "errors": ["wrong_type:count:str"], "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 53, "mode": "strict", "processed_at": "2026-12-08T10:18:58.628609+00:00"}}
+ 25 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"United Kingdom\",\"DEST_COUNTRY_NAME\":\"United States\",\"count\":-1970}", "errors": ["negative:count"], "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 55, "mode": "strict", "processed_at": "2026-12-08T10:18:58.633890+00:00"}}
+===== flights.strict.repaired (0 messages) =====
+===== flights.lenient.valid (30 messages) =====
+  0 | {"ORIGIN_COUNTRY_NAME": "Romania", "DEST_COUNTRY_NAME": "United States", "count": 15}
+  1 | {"ORIGIN_COUNTRY_NAME": "Singapore", "DEST_COUNTRY_NAME": "United States", "count": 1}
+  2 | {"ORIGIN_COUNTRY_NAME": "United States", "DEST_COUNTRY_NAME": "Costa Rica", "count": 588}
+  3 | {"ORIGIN_COUNTRY_NAME": "Sint Maarten", "DEST_COUNTRY_NAME": "United States", "count": 325}
+  4 | {"ORIGIN_COUNTRY_NAME": "United States", "DEST_COUNTRY_NAME": "Malta", "count": 1}
+  5 | {"ORIGIN_COUNTRY_NAME": "United States", "DEST_COUNTRY_NAME": "Anguilla", "count": 0}
+  6 | {"ORIGIN_COUNTRY_NAME": "United States", "DEST_COUNTRY_NAME": "Turks and Caicos Islands", "count": 230}
+  7 | {"ORIGIN_COUNTRY_NAME": "Gibraltar", "DEST_COUNTRY_NAME": "United States", "count": 1}
+  8 | {"ORIGIN_COUNTRY_NAME": "United States", "DEST_COUNTRY_NAME": "Italy", "count": 382}
+  9 | {"ORIGIN_COUNTRY_NAME": "Russia", "DEST_COUNTRY_NAME": "United States", "count": 161}
+ 10 | {"ORIGIN_COUNTRY_NAME": "Netherlands", "DEST_COUNTRY_NAME": "United States", "count": 660}
+ 11 | {"ORIGIN_COUNTRY_NAME": "United States", "DEST_COUNTRY_NAME": "Iceland", "count": 181}
+ 12 | {"ORIGIN_COUNTRY_NAME": "United States", "DEST_COUNTRY_NAME": "Marshall Islands", "count": 42}
+ 13 | {"ORIGIN_COUNTRY_NAME": "United States", "DEST_COUNTRY_NAME": "Luxembourg", "count": 155}
+ 14 | {"ORIGIN_COUNTRY_NAME": "United States", "DEST_COUNTRY_NAME": "Honduras", "count": 362}
+ 15 | {"ORIGIN_COUNTRY_NAME": "United States", "DEST_COUNTRY_NAME": "The Bahamas", "count": 955}
+ 16 | {"ORIGIN_COUNTRY_NAME": "Senegal", "DEST_COUNTRY_NAME": "United States", "count": 42}
+ 17 | {"ORIGIN_COUNTRY_NAME": "United States", "DEST_COUNTRY_NAME": "El Salvador", "count": 561}
+ 18 | {"ORIGIN_COUNTRY_NAME": "Angola", "DEST_COUNTRY_NAME": "United States", "count": 13}
+ 19 | {"ORIGIN_COUNTRY_NAME": "United States", "DEST_COUNTRY_NAME": "Switzerland", "count": 294}
+ 20 | {"ORIGIN_COUNTRY_NAME": "United States", "DEST_COUNTRY_NAME": "Sint Maarten", "count": 325}
+ 21 | {"ORIGIN_COUNTRY_NAME": "United States", "DEST_COUNTRY_NAME": "Hong Kong", "count": 332}
+ 22 | {"ORIGIN_COUNTRY_NAME": "United States", "DEST_COUNTRY_NAME": "United States", "count": 370002}
+ 23 | {"ORIGIN_COUNTRY_NAME": "Mexico", "DEST_COUNTRY_NAME": "United States", "count": 7140}
+ 24 | {"ORIGIN_COUNTRY_NAME": "France", "DEST_COUNTRY_NAME": "United States", "count": 952}
+ 25 | {"ORIGIN_COUNTRY_NAME": "Germany", "DEST_COUNTRY_NAME": "United States", "count": 1336}
+ 26 | {"ORIGIN_COUNTRY_NAME": "Japan", "DEST_COUNTRY_NAME": "United States", "count": 1496}
+ 27 | {"ORIGIN_COUNTRY_NAME": "Canada", "DEST_COUNTRY_NAME": "United States", "count": 8483}
+ 28 | {"ORIGIN_COUNTRY_NAME": "Brazil", "DEST_COUNTRY_NAME": "United States", "count": 619}
+ 29 | {"ORIGIN_COUNTRY_NAME": "United Kingdom", "DEST_COUNTRY_NAME": "United States", "count": 1970}
+===== flights.lenient.repaired (7 messages) =====
+  0 | {"ORIGIN_COUNTRY_NAME": "Croatia", "DEST_COUNTRY_NAME": "United States", "count": 1, "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 1, "mode": "lenient", "processed_at": "2026-12-08T10:19:16.142211+00:00", "repairs": ["normalised:ORIGIN_COUNTRY_NAME:'croatia'->'Croatia'", "coerced:count:'1'->1"]}}
+  1 | {"ORIGIN_COUNTRY_NAME": "Ireland", "DEST_COUNTRY_NAME": "United States", "count": 344, "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 2, "mode": "lenient", "processed_at": "2026-12-08T10:19:17.138170+00:00", "repairs": ["dropped_fields:extra"]}}
+  2 | {"count": 40, "ORIGIN_COUNTRY_NAME": "United States", "DEST_COUNTRY_NAME": "Senegal", "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 10, "mode": "lenient", "processed_at": "2026-12-08T10:19:18.155497+00:00", "repairs": ["flattened:route"]}}
+  3 | {"ORIGIN_COUNTRY_NAME": "Marshall Islands", "DEST_COUNTRY_NAME": "United States", "count": 39, "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 13, "mode": "lenient", "processed_at": "2026-12-08T10:19:18.160619+00:00", "repairs": ["coerced:count:'39'->39"]}}
+  4 | {"ORIGIN_COUNTRY_NAME": "Paraguay", "DEST_COUNTRY_NAME": "United States", "count": 6, "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 17, "mode": "lenient", "processed_at": "2026-12-08T10:19:18.166118+00:00", "repairs": ["dropped_fields:note"]}}
+  5 | {"ORIGIN_COUNTRY_NAME": "United States", "DEST_COUNTRY_NAME": "Pakistan", "count": 12, "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 23, "mode": "lenient", "processed_at": "2026-12-08T10:19:18.172835+00:00", "repairs": ["coerced:count:'12'->12"]}}
+  6 | {"ORIGIN_COUNTRY_NAME": "United States", "DEST_COUNTRY_NAME": "Mexico", "count": 7140, "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 40, "mode": "lenient", "processed_at": "2026-12-08T10:19:18.192492+00:00", "repairs": ["coerced:count:'7140'->7140"]}}
+===== flights.lenient.dlq (19 messages) =====
+  0 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":null,\"DEST_COUNTRY_NAME\":\"United States\",\"count\":62}", "errors": ["null:ORIGIN_COUNTRY_NAME"], "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 3, "mode": "lenient", "processed_at": "2026-12-08T10:19:17.139682+00:00"}}
+  1 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"United States\",\"DEST_COUNTRY_NAME\":\"Egypt\",\"count\":-15}", "errors": ["negative:count"], "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 4, "mode": "lenient", "processed_at": "2026-12-08T10:19:18.143120+00:00"}}
+  2 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"India\",\"DEST_COUNTRY_NAME\":\"United States\",\"count\":\"sixty-two\"}", "errors": ["wrong_type:count:str"], "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 5, "mode": "lenient", "processed_at": "2026-12-08T10:19:18.145873+00:00"}}
+  3 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"Grenada\",\"count\":62}", "errors": ["missing:DEST_COUNTRY_NAME"], "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 7, "mode": "lenient", "processed_at": "2026-12-08T10:19:18.149770+00:00"}}
+  4 | {"raw": "THIS_IS_NOT_JSON", "errors": ["invalid_json"], "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 8, "mode": "lenient", "processed_at": "2026-12-08T10:19:18.151481+00:00"}}
+  5 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"United States\",\"DEST_COUNTRY_NAME\":\"Moldova\",\"count\":null}", "errors": ["null:count"], "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 11, "mode": "lenient", "processed_at": "2026-12-08T10:19:18.157793+00:00"}}
+  6 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"United States\",\"DEST_COUNTRY_NAME\":\"\",\"count\":64}", "errors": ["empty:DEST_COUNTRY_NAME"], "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 14, "mode": "lenient", "processed_at": "2026-12-08T10:19:18.162064+00:00"}}
+  7 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"United States\",\"DEST_COUNTRY_NAME\":\"Algeria\"}", "errors": ["missing:count"], "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 18, "mode": "lenient", "processed_at": "2026-12-08T10:19:18.167224+00:00"}}
+  8 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"United States\",\"DEST_COUNTRY_NAME\":\"Samoa\",\"count\":\"twenty-five\"}", "errors": ["wrong_type:count:str"], "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 32, "mode": "lenient", "processed_at": "2026-12-08T10:19:18.183226+00:00"}}
+  9 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"United States\",\"DEST_COUNTRY_NAME\":\"United States\",\"count\":-370002}", "errors": ["negative:count"], "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 38, "mode": "lenient", "processed_at": "2026-12-08T10:19:18.190191+00:00"}}
+ 10 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"France\",\"DEST_COUNTRY_NAME\":\"United States\",\"count\":null}", "errors": ["null:count"], "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 42, "mode": "lenient", "processed_at": "2026-12-08T10:19:18.194609+00:00"}}
+ 11 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"Germany\",\"DEST_COUNTRY_NAME\":\"United States\",\"count\":\"one thousand\"}", "errors": ["wrong_type:count:str"], "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 44, "mode": "lenient", "processed_at": "2026-12-08T10:19:18.196745+00:00"}}
+ 12 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"Japan\",\"DEST_COUNTRY_NAME\":\"United States\",\"count\":1496,\"schema_version\":2}", "errors": ["duplicate_route:first_at_offset_45"], "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 46, "mode": "lenient", "processed_at": "2026-12-08T10:19:18.198828+00:00"}}
+ 13 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"Canada\",\"DEST_COUNTRY_NAME\":\"United States\",\"count\":8483,\"source\":\"manual\"}", "errors": ["duplicate_route:first_at_offset_47"], "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 48, "mode": "lenient", "processed_at": "2026-12-08T10:19:18.201216+00:00"}}
+ 14 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"Canada\",\"DEST_COUNTRY_NAME\":\"United States\"}", "errors": ["missing:count"], "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 49, "mode": "lenient", "processed_at": "2026-12-08T10:19:18.202300+00:00"}}
+ 15 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"Italy\",\"DEST_COUNTRY_NAME\":\"United States\",\"count\":438", "errors": ["invalid_json"], "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 50, "mode": "lenient", "processed_at": "2026-12-08T10:19:18.203344+00:00"}}
+ 16 | {"raw": "BROKEN_JSON_LINE", "errors": ["invalid_json"], "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 51, "mode": "lenient", "processed_at": "2026-12-08T10:19:18.204353+00:00"}}
+ 17 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"Brazil\",\"DEST_COUNTRY_NAME\":\"United States\",\"count\":\"619 \"}", "errors": ["duplicate_route:first_at_offset_52"], "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 53, "mode": "lenient", "processed_at": "2026-12-08T10:19:18.206395+00:00"}}
+ 18 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"United Kingdom\",\"DEST_COUNTRY_NAME\":\"United States\",\"count\":-1970}", "errors": ["negative:count"], "_dq": {"source_topic": "flights.raw", "source_partition": 0, "source_offset": 55, "mode": "lenient", "processed_at": "2026-12-08T10:19:18.208433+00:00"}}

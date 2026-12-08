@@ -1,0 +1,140 @@
+[fuzz] offset  0 non_utf8_bytes
+[fuzz] offset  1 empty_value
+[fuzz] offset  2 null_value
+[fuzz] offset  3 whitespace_only
+[fuzz] offset  4 json_array
+[fuzz] offset  5 json_number
+[fuzz] offset  6 json_null
+[fuzz] offset  7 json_string
+[fuzz] offset  8 deep_nesting
+[fuzz] offset  9 count_bool
+[fuzz] offset 10 count_float
+[fuzz] offset 11 count_nan
+[fuzz] offset 12 count_infinity
+[fuzz] offset 13 count_huge_int
+[fuzz] offset 14 country_number
+[fuzz] offset 15 country_object
+[fuzz] offset 16 route_not_object
+[fuzz] offset 17 utf8_bom
+[fuzz] offset 18 duplicate_keys
+[fuzz] offset 19 unicode_names
+[fuzz] offset 20 valid_control
+[fuzz] sent 21 messages to fuzz.raw
+[consumer] mode=strict group=fuzz-strict input=fuzz.raw -> {'valid': 'fuzz.strict.valid', 'repaired': 'fuzz.strict.repaired', 'dlq': 'fuzz.strict.dlq'}
+[consumer] offset   0 -> dlq      ['not_utf8']
+[consumer] offset   1 -> dlq      ['empty_message']
+[consumer] offset   2 -> dlq      ['empty_message']
+[consumer] offset   3 -> dlq      ['empty_message']
+[consumer] offset   4 -> dlq      ['not_an_object:list']
+[consumer] offset   5 -> dlq      ['not_an_object:int']
+[consumer] offset   6 -> dlq      ['not_an_object:NoneType']
+[consumer] offset   7 -> dlq      ['not_an_object:str']
+[consumer] offset   8 -> dlq      ['invalid_json']
+[consumer] offset   9 -> dlq      ['wrong_type:count:bool']
+[consumer] offset  10 -> dlq      ['wrong_type:count:float']
+[consumer] offset  11 -> dlq      ['wrong_type:count:float']
+[consumer] offset  12 -> dlq      ['wrong_type:count:float']
+[consumer] offset  13 -> dlq      ['invalid_json']
+[consumer] offset  14 -> dlq      ['wrong_type:ORIGIN_COUNTRY_NAME:int']
+[consumer] offset  15 -> dlq      ['wrong_type:ORIGIN_COUNTRY_NAME:dict']
+[consumer] offset  16 -> dlq      ['missing:ORIGIN_COUNTRY_NAME', 'missing:DEST_COUNTRY_NAME', 'unexpected_fields:route']
+[consumer] offset  17 -> dlq      ['invalid_json']
+[consumer] offset  18 -> dlq      ['negative:count']
+[consumer] offset  19 -> valid    
+[consumer] offset  20 -> valid    
+
+[consumer] ===== summary =====
+[consumer] mode=strict consumed=21 valid=2 repaired=0 dlq=19
+[consumer]   dlq reason wrong_type           6
+[consumer]   dlq reason not_an_object        4
+[consumer]   dlq reason empty_message        3
+[consumer]   dlq reason invalid_json         3
+[consumer]   dlq reason missing              2
+[consumer]   dlq reason not_utf8             1
+[consumer]   dlq reason unexpected_fields    1
+[consumer]   dlq reason negative             1
+[exit code 0]
+[consumer] mode=lenient group=fuzz-lenient input=fuzz.raw -> {'valid': 'fuzz.lenient.valid', 'repaired': 'fuzz.lenient.repaired', 'dlq': 'fuzz.lenient.dlq'}
+[consumer] offset   0 -> dlq      ['not_utf8']
+[consumer] offset   1 -> dlq      ['empty_message']
+[consumer] offset   2 -> dlq      ['empty_message']
+[consumer] offset   3 -> dlq      ['empty_message']
+[consumer] offset   4 -> dlq      ['not_an_object:list']
+[consumer] offset   5 -> dlq      ['not_an_object:int']
+[consumer] offset   6 -> dlq      ['not_an_object:NoneType']
+[consumer] offset   7 -> dlq      ['not_an_object:str']
+[consumer] offset   8 -> dlq      ['invalid_json']
+[consumer] offset   9 -> dlq      ['wrong_type:count:bool']
+[consumer] offset  10 -> dlq      ['wrong_type:count:float']
+[consumer] offset  11 -> dlq      ['wrong_type:count:float']
+[consumer] offset  12 -> dlq      ['wrong_type:count:float']
+[consumer] offset  13 -> dlq      ['invalid_json']
+[consumer] offset  14 -> dlq      ['wrong_type:ORIGIN_COUNTRY_NAME:int']
+[consumer] offset  15 -> dlq      ['wrong_type:ORIGIN_COUNTRY_NAME:dict']
+[consumer] offset  16 -> dlq      ['missing:ORIGIN_COUNTRY_NAME', 'missing:DEST_COUNTRY_NAME']
+[consumer] offset  17 -> dlq      ['invalid_json']
+[consumer] offset  18 -> dlq      ['negative:count']
+[consumer] offset  19 -> valid    
+[consumer] offset  20 -> valid    
+
+[consumer] ===== summary =====
+[consumer] mode=lenient consumed=21 valid=2 repaired=0 dlq=19
+[consumer]   dlq reason wrong_type           6
+[consumer]   dlq reason not_an_object        4
+[consumer]   dlq reason empty_message        3
+[consumer]   dlq reason invalid_json         3
+[consumer]   dlq reason missing              2
+[consumer]   dlq reason not_utf8             1
+[consumer]   dlq reason negative             1
+[exit code 0]
+===== fuzz.strict.valid (2 messages) =====
+  0 | {"ORIGIN_COUNTRY_NAME": "Côte d'Ivoire", "DEST_COUNTRY_NAME": "日本", "count": 7}
+  1 | {"ORIGIN_COUNTRY_NAME": "Fuzzland", "DEST_COUNTRY_NAME": "Testonia", "count": 5}
+===== fuzz.strict.dlq (19 messages) =====
+  0 | {"raw": "��\u0000�garbage", "errors": ["not_utf8"], "_dq": {"source_topic": "fuzz.raw", "source_partition": 0, "source_offset": 0, "mode": "strict", "processed_at": "2026-12-08T10:21:31.495851+00:00"}}
+  1 | {"raw": "", "errors": ["empty_message"], "_dq": {"source_topic": "fuzz.raw", "source_partition": 0, "source_offset": 1, "mode": "strict", "processed_at": "2026-12-08T10:21:32.392913+00:00"}}
+  2 | {"raw": null, "errors": ["empty_message"], "_dq": {"source_topic": "fuzz.raw", "source_partition": 0, "source_offset": 2, "mode": "strict", "processed_at": "2026-12-08T10:21:32.395668+00:00"}}
+  3 | {"raw": "   \t ", "errors": ["empty_message"], "_dq": {"source_topic": "fuzz.raw", "source_partition": 0, "source_offset": 3, "mode": "strict", "processed_at": "2026-12-08T10:21:32.397434+00:00"}}
+  4 | {"raw": "[{\"ORIGIN_COUNTRY_NAME\":\"A\",\"DEST_COUNTRY_NAME\":\"B\",\"count\":1}]", "errors": ["not_an_object:list"], "_dq": {"source_topic": "fuzz.raw", "source_partition": 0, "source_offset": 4, "mode": "strict", "processed_at": "2026-12-08T10:21:32.398901+00:00"}}
+  5 | {"raw": "42", "errors": ["not_an_object:int"], "_dq": {"source_topic": "fuzz.raw", "source_partition": 0, "source_offset": 5, "mode": "strict", "processed_at": "2026-12-08T10:21:32.400319+00:00"}}
+  6 | {"raw": "null", "errors": ["not_an_object:NoneType"], "_dq": {"source_topic": "fuzz.raw", "source_partition": 0, "source_offset": 6, "mode": "strict", "processed_at": "2026-12-08T10:21:32.402001+00:00"}}
+  7 | {"raw": "\"hello\"", "errors": ["not_an_object:str"], "_dq": {"source_topic": "fuzz.raw", "source_partition": 0, "source_offset": 7, "mode": "strict", "processed_at": "2026-12-08T10:21:32.403222+00:00"}}
+  8 | {"raw": "[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[
+  9 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"A\",\"DEST_COUNTRY_NAME\":\"B\",\"count\":true}", "errors": ["wrong_type:count:bool"], "_dq": {"source_topic": "fuzz.raw", "source_partition": 0, "source_offset": 9, "mode": "strict", "processed_at": "2026-12-08T10:21:32.407274+00:00"}}
+ 10 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"A\",\"DEST_COUNTRY_NAME\":\"B\",\"count\":3.5}", "errors": ["wrong_type:count:float"], "_dq": {"source_topic": "fuzz.raw", "source_partition": 0, "source_offset": 10, "mode": "strict", "processed_at": "2026-12-08T10:21:32.408458+00:00"}}
+ 11 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"A\",\"DEST_COUNTRY_NAME\":\"B\",\"count\":NaN}", "errors": ["wrong_type:count:float"], "_dq": {"source_topic": "fuzz.raw", "source_partition": 0, "source_offset": 11, "mode": "strict", "processed_at": "2026-12-08T10:21:32.409484+00:00"}}
+ 12 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"A\",\"DEST_COUNTRY_NAME\":\"B\",\"count\":Infinity}", "errors": ["wrong_type:count:float"], "_dq": {"source_topic": "fuzz.raw", "source_partition": 0, "source_offset": 12, "mode": "strict", "processed_at": "2026-12-08T10:21:32.410512+00:00"}}
+ 13 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"A\",\"DEST_COUNTRY_NAME\":\"B\",\"count\":999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+ 14 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":123,\"DEST_COUNTRY_NAME\":\"B\",\"count\":1}", "errors": ["wrong_type:ORIGIN_COUNTRY_NAME:int"], "_dq": {"source_topic": "fuzz.raw", "source_partition": 0, "source_offset": 14, "mode": "strict", "processed_at": "2026-12-08T10:21:32.412926+00:00"}}
+ 15 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":{\"x\":1},\"DEST_COUNTRY_NAME\":\"B\",\"count\":1}", "errors": ["wrong_type:ORIGIN_COUNTRY_NAME:dict"], "_dq": {"source_topic": "fuzz.raw", "source_partition": 0, "source_offset": 15, "mode": "strict", "processed_at": "2026-12-08T10:21:32.414094+00:00"}}
+ 16 | {"raw": "{\"route\":\"A->B\",\"count\":1}", "errors": ["missing:ORIGIN_COUNTRY_NAME", "missing:DEST_COUNTRY_NAME", "unexpected_fields:route"], "_dq": {"source_topic": "fuzz.raw", "source_partition": 0, "source_offset": 16, "mode": "strict", "processed_at": "2026-12-08T10:21:32.415205+00:00"}}
+ 17 | {"raw": "﻿{\"ORIGIN_COUNTRY_NAME\":\"A\",\"DEST_COUNTRY_NAME\":\"B\",\"count\":1}", "errors": ["invalid_json"], "_dq": {"source_topic": "fuzz.raw", "source_partition": 0, "source_offset": 17, "mode": "strict", "processed_at": "2026-12-08T10:21:32.416170+00:00"}}
+ 18 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"A\",\"DEST_COUNTRY_NAME\":\"B\",\"count\":1,\"count\":-1}", "errors": ["negative:count"], "_dq": {"source_topic": "fuzz.raw", "source_partition": 0, "source_offset": 18, "mode": "strict", "processed_at": "2026-12-08T10:21:32.417125+00:00"}}
+===== fuzz.lenient.valid (2 messages) =====
+  0 | {"ORIGIN_COUNTRY_NAME": "Côte d'Ivoire", "DEST_COUNTRY_NAME": "日本", "count": 7}
+  1 | {"ORIGIN_COUNTRY_NAME": "Fuzzland", "DEST_COUNTRY_NAME": "Testonia", "count": 5}
+===== fuzz.lenient.repaired (0 messages) =====
+===== fuzz.lenient.dlq (19 messages) =====
+  0 | {"raw": "��\u0000�garbage", "errors": ["not_utf8"], "_dq": {"source_topic": "fuzz.raw", "source_partition": 0, "source_offset": 0, "mode": "lenient", "processed_at": "2026-12-08T10:21:39.424354+00:00"}}
+  1 | {"raw": "", "errors": ["empty_message"], "_dq": {"source_topic": "fuzz.raw", "source_partition": 0, "source_offset": 1, "mode": "lenient", "processed_at": "2026-12-08T10:21:40.318567+00:00"}}
+  2 | {"raw": null, "errors": ["empty_message"], "_dq": {"source_topic": "fuzz.raw", "source_partition": 0, "source_offset": 2, "mode": "lenient", "processed_at": "2026-12-08T10:21:40.319908+00:00"}}
+  3 | {"raw": "   \t ", "errors": ["empty_message"], "_dq": {"source_topic": "fuzz.raw", "source_partition": 0, "source_offset": 3, "mode": "lenient", "processed_at": "2026-12-08T10:21:40.322366+00:00"}}
+  4 | {"raw": "[{\"ORIGIN_COUNTRY_NAME\":\"A\",\"DEST_COUNTRY_NAME\":\"B\",\"count\":1}]", "errors": ["not_an_object:list"], "_dq": {"source_topic": "fuzz.raw", "source_partition": 0, "source_offset": 4, "mode": "lenient", "processed_at": "2026-12-08T10:21:40.323998+00:00"}}
+  5 | {"raw": "42", "errors": ["not_an_object:int"], "_dq": {"source_topic": "fuzz.raw", "source_partition": 0, "source_offset": 5, "mode": "lenient", "processed_at": "2026-12-08T10:21:40.325095+00:00"}}
+  6 | {"raw": "null", "errors": ["not_an_object:NoneType"], "_dq": {"source_topic": "fuzz.raw", "source_partition": 0, "source_offset": 6, "mode": "lenient", "processed_at": "2026-12-08T10:21:40.326417+00:00"}}
+  7 | {"raw": "\"hello\"", "errors": ["not_an_object:str"], "_dq": {"source_topic": "fuzz.raw", "source_partition": 0, "source_offset": 7, "mode": "lenient", "processed_at": "2026-12-08T10:21:40.327445+00:00"}}
+  8 | {"raw": "[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[
+  9 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"A\",\"DEST_COUNTRY_NAME\":\"B\",\"count\":true}", "errors": ["wrong_type:count:bool"], "_dq": {"source_topic": "fuzz.raw", "source_partition": 0, "source_offset": 9, "mode": "lenient", "processed_at": "2026-12-08T10:21:40.332083+00:00"}}
+ 10 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"A\",\"DEST_COUNTRY_NAME\":\"B\",\"count\":3.5}", "errors": ["wrong_type:count:float"], "_dq": {"source_topic": "fuzz.raw", "source_partition": 0, "source_offset": 10, "mode": "lenient", "processed_at": "2026-12-08T10:21:40.333384+00:00"}}
+ 11 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"A\",\"DEST_COUNTRY_NAME\":\"B\",\"count\":NaN}", "errors": ["wrong_type:count:float"], "_dq": {"source_topic": "fuzz.raw", "source_partition": 0, "source_offset": 11, "mode": "lenient", "processed_at": "2026-12-08T10:21:40.334888+00:00"}}
+ 12 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"A\",\"DEST_COUNTRY_NAME\":\"B\",\"count\":Infinity}", "errors": ["wrong_type:count:float"], "_dq": {"source_topic": "fuzz.raw", "source_partition": 0, "source_offset": 12, "mode": "lenient", "processed_at": "2026-12-08T10:21:40.335948+00:00"}}
+ 13 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"A\",\"DEST_COUNTRY_NAME\":\"B\",\"count\":999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+ 14 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":123,\"DEST_COUNTRY_NAME\":\"B\",\"count\":1}", "errors": ["wrong_type:ORIGIN_COUNTRY_NAME:int"], "_dq": {"source_topic": "fuzz.raw", "source_partition": 0, "source_offset": 14, "mode": "lenient", "processed_at": "2026-12-08T10:21:40.338086+00:00"}}
+ 15 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":{\"x\":1},\"DEST_COUNTRY_NAME\":\"B\",\"count\":1}", "errors": ["wrong_type:ORIGIN_COUNTRY_NAME:dict"], "_dq": {"source_topic": "fuzz.raw", "source_partition": 0, "source_offset": 15, "mode": "lenient", "processed_at": "2026-12-08T10:21:40.339401+00:00"}}
+ 16 | {"raw": "{\"route\":\"A->B\",\"count\":1}", "errors": ["missing:ORIGIN_COUNTRY_NAME", "missing:DEST_COUNTRY_NAME"], "_dq": {"source_topic": "fuzz.raw", "source_partition": 0, "source_offset": 16, "mode": "lenient", "processed_at": "2026-12-08T10:21:40.340709+00:00"}}
+ 17 | {"raw": "﻿{\"ORIGIN_COUNTRY_NAME\":\"A\",\"DEST_COUNTRY_NAME\":\"B\",\"count\":1}", "errors": ["invalid_json"], "_dq": {"source_topic": "fuzz.raw", "source_partition": 0, "source_offset": 17, "mode": "lenient", "processed_at": "2026-12-08T10:21:40.341966+00:00"}}
+ 18 | {"raw": "{\"ORIGIN_COUNTRY_NAME\":\"A\",\"DEST_COUNTRY_NAME\":\"B\",\"count\":1,\"count\":-1}", "errors": ["negative:count"], "_dq": {"source_topic": "fuzz.raw", "source_partition": 0, "source_offset": 18, "mode": "lenient", "processed_at": "2026-12-08T10:21:40.343339+00:00"}}
+
+===== untruncated error fields for long DLQ records (lines above are cut at 300 chars) =====
+offset 8: raw_length=200000 errors=['invalid_json']
+offset 13: raw_length=5060 errors=['invalid_json']

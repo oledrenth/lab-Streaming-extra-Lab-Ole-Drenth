@@ -1,0 +1,13 @@
+[consumer] mode=lenient group=dq-lenient input=flights.raw -> {'valid': 'flights.lenient.valid', 'repaired': 'flights.lenient.repaired', 'dlq': 'flights.lenient.dlq'}
+
+[consumer] ===== summary =====
+[consumer] mode=lenient consumed=0 valid=0 repaired=0 dlq=0
+
+Consumer group 'dq-lenient' has no active members.
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+dq-lenient      flights.raw     0          56              56              0               -               -               -
+Consumer group 'dq-strict' has no active members.
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+dq-strict       flights.raw     0          56              56              0               -               -               -

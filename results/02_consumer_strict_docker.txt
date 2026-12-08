@@ -1,0 +1,67 @@
+[consumer] mode=strict group=dq-strict input=flights.raw -> {'valid': 'flights.strict.valid', 'repaired': 'flights.strict.repaired', 'dlq': 'flights.strict.dlq'}
+[consumer] offset   0 -> valid    
+[consumer] offset   1 -> dlq      ['wrong_type:count:str']
+[consumer] offset   2 -> dlq      ['unexpected_fields:extra']
+[consumer] offset   3 -> dlq      ['null:ORIGIN_COUNTRY_NAME']
+[consumer] offset   4 -> dlq      ['negative:count']
+[consumer] offset   5 -> dlq      ['wrong_type:count:str']
+[consumer] offset   6 -> valid    
+[consumer] offset   7 -> dlq      ['missing:DEST_COUNTRY_NAME']
+[consumer] offset   8 -> dlq      ['invalid_json']
+[consumer] offset   9 -> valid    
+[consumer] offset  10 -> dlq      ['missing:ORIGIN_COUNTRY_NAME', 'missing:DEST_COUNTRY_NAME', 'unexpected_fields:route']
+[consumer] offset  11 -> dlq      ['null:count']
+[consumer] offset  12 -> valid    
+[consumer] offset  13 -> dlq      ['wrong_type:count:str']
+[consumer] offset  14 -> dlq      ['empty:DEST_COUNTRY_NAME']
+[consumer] offset  15 -> valid    
+[consumer] offset  16 -> valid    
+[consumer] offset  17 -> dlq      ['unexpected_fields:note']
+[consumer] offset  18 -> dlq      ['missing:count']
+[consumer] offset  19 -> valid    
+[consumer] offset  20 -> valid    
+[consumer] offset  21 -> valid    
+[consumer] offset  22 -> valid    
+[consumer] offset  23 -> dlq      ['wrong_type:count:str']
+[consumer] offset  24 -> valid    
+[consumer] offset  25 -> valid    
+[consumer] offset  26 -> valid    
+[consumer] offset  27 -> valid    
+[consumer] offset  28 -> valid    
+[consumer] offset  29 -> valid    
+[consumer] offset  30 -> valid    
+[consumer] offset  31 -> valid    
+[consumer] offset  32 -> dlq      ['wrong_type:count:str']
+[consumer] offset  33 -> valid    
+[consumer] offset  34 -> valid    
+[consumer] offset  35 -> valid    
+[consumer] offset  36 -> valid    
+[consumer] offset  37 -> valid    
+[consumer] offset  38 -> dlq      ['negative:count']
+[consumer] offset  39 -> valid    
+[consumer] offset  40 -> dlq      ['wrong_type:count:str']
+[consumer] offset  41 -> valid    
+[consumer] offset  42 -> dlq      ['null:count']
+[consumer] offset  43 -> valid    
+[consumer] offset  44 -> dlq      ['wrong_type:count:str']
+[consumer] offset  45 -> valid    
+[consumer] offset  46 -> dlq      ['unexpected_fields:schema_version']
+[consumer] offset  47 -> valid    
+[consumer] offset  48 -> dlq      ['unexpected_fields:source']
+[consumer] offset  49 -> dlq      ['missing:count']
+[consumer] offset  50 -> dlq      ['invalid_json']
+[consumer] offset  51 -> dlq      ['invalid_json']
+[consumer] offset  52 -> valid    
+[consumer] offset  53 -> dlq      ['wrong_type:count:str']
+[consumer] offset  54 -> valid    
+[consumer] offset  55 -> dlq      ['negative:count']
+
+[consumer] ===== summary =====
+[consumer] mode=strict consumed=56 valid=30 repaired=0 dlq=26
+[consumer]   dlq reason wrong_type           8
+[consumer]   dlq reason unexpected_fields    5
+[consumer]   dlq reason missing              5
+[consumer]   dlq reason null                 3
+[consumer]   dlq reason negative             3
+[consumer]   dlq reason invalid_json         3
+[consumer]   dlq reason empty                1
