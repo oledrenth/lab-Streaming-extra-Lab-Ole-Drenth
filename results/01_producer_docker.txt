@@ -1,0 +1,59 @@
+[producer] line   1 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"Romania","DEST_COUNTRY_NAME":"United States","count":15}
+%4|1796725072.566|GETPID|rdkafka#producer-1| [thrd:main]: Failed to acquire idempotence PID from broker kafka:9092/1: Broker: Coordinator load in progress: retrying
+[producer] line   2 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"croatia","DEST_COUNTRY_NAME":"United States","count":"1"}
+[producer] line   3 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"Ireland","DEST_COUNTRY_NAME":"United States","count":344,"extra":"legacy"}
+[producer] line   4 -> flights.raw: {"ORIGIN_COUNTRY_NAME":null,"DEST_COUNTRY_NAME":"United States","count":62}
+[producer] line   5 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"United States","DEST_COUNTRY_NAME":"Egypt","count":-15}
+[producer] line   6 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"India","DEST_COUNTRY_NAME":"United States","count":"sixty-two"}
+[producer] line   7 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"Singapore","DEST_COUNTRY_NAME":"United States","count":1}
+[producer] line   8 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"Grenada","count":62}
+[producer] line   9 -> flights.raw: THIS_IS_NOT_JSON
+[producer] line  10 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"United States","DEST_COUNTRY_NAME":"Costa Rica","count":588}
+[producer] line  11 -> flights.raw: {"route":{"from":"United States","to":"Senegal"},"count":40}
+[producer] line  12 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"United States","DEST_COUNTRY_NAME":"Moldova","count":null}
+[producer] line  13 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"Sint Maarten","DEST_COUNTRY_NAME":"United States","count":325}
+[producer] line  14 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"Marshall Islands","DEST_COUNTRY_NAME":"United States","count":"39"}
+[producer] line  15 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"United States","DEST_COUNTRY_NAME":"","count":64}
+[producer] line  16 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"United States","DEST_COUNTRY_NAME":"Malta","count":1}
+[producer] line  17 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"United States","DEST_COUNTRY_NAME":"Anguilla","count":0}
+[producer] line  18 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"Paraguay","DEST_COUNTRY_NAME":"United States","count":6,"note":"estimated"}
+[producer] line  19 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"United States","DEST_COUNTRY_NAME":"Algeria"}
+[producer] line  20 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"United States","DEST_COUNTRY_NAME":"Turks and Caicos Islands","count":230}
+[producer] line  21 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"Gibraltar","DEST_COUNTRY_NAME":"United States","count":1}
+[producer] line  22 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"United States","DEST_COUNTRY_NAME":"Italy","count":382}
+[producer] line  23 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"Russia","DEST_COUNTRY_NAME":"United States","count":161}
+[producer] line  24 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"United States","DEST_COUNTRY_NAME":"Pakistan","count":"12"}
+[producer] line  25 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"Netherlands","DEST_COUNTRY_NAME":"United States","count":660}
+[producer] line  26 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"United States","DEST_COUNTRY_NAME":"Iceland","count":181}
+[producer] line  27 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"United States","DEST_COUNTRY_NAME":"Marshall Islands","count":42}
+[producer] line  28 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"United States","DEST_COUNTRY_NAME":"Luxembourg","count":155}
+[producer] line  29 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"United States","DEST_COUNTRY_NAME":"Honduras","count":362}
+[producer] line  30 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"United States","DEST_COUNTRY_NAME":"The Bahamas","count":955}
+[producer] line  31 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"Senegal","DEST_COUNTRY_NAME":"United States","count":42}
+[producer] line  32 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"United States","DEST_COUNTRY_NAME":"El Salvador","count":561}
+[producer] line  33 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"United States","DEST_COUNTRY_NAME":"Samoa","count":"twenty-five"}
+[producer] line  34 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"Angola","DEST_COUNTRY_NAME":"United States","count":13}
+[producer] line  35 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"United States","DEST_COUNTRY_NAME":"Switzerland","count":294}
+[producer] line  36 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"United States","DEST_COUNTRY_NAME":"Sint Maarten","count":325}
+[producer] line  37 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"United States","DEST_COUNTRY_NAME":"Hong Kong","count":332}
+[producer] line  38 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"United States","DEST_COUNTRY_NAME":"United States","count":370002}
+[producer] line  39 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"United States","DEST_COUNTRY_NAME":"United States","count":-370002}
+[producer] line  40 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"Mexico","DEST_COUNTRY_NAME":"United States","count":7140}
+[producer] line  41 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"United States","DEST_COUNTRY_NAME":"Mexico","count":"7140"}
+[producer] line  42 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"France","DEST_COUNTRY_NAME":"United States","count":952}
+[producer] line  43 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"France","DEST_COUNTRY_NAME":"United States","count":null}
+[producer] line  44 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"Germany","DEST_COUNTRY_NAME":"United States","count":1336}
+[producer] line  45 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"Germany","DEST_COUNTRY_NAME":"United States","count":"one thousand"}
+[producer] line  46 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"Japan","DEST_COUNTRY_NAME":"United States","count":1496}
+[producer] line  47 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"Japan","DEST_COUNTRY_NAME":"United States","count":1496,"schema_version":2}
+[producer] line  48 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"Canada","DEST_COUNTRY_NAME":"United States","count":8483}
+[producer] line  49 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"Canada","DEST_COUNTRY_NAME":"United States","count":8483,"source":"manual"}
+[producer] line  50 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"Canada","DEST_COUNTRY_NAME":"United States"}
+[producer] line  51 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"Italy","DEST_COUNTRY_NAME":"United States","count":438
+[producer] line  52 -> flights.raw: BROKEN_JSON_LINE
+[producer] line  53 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"Brazil","DEST_COUNTRY_NAME":"United States","count":619}
+[producer] line  54 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"Brazil","DEST_COUNTRY_NAME":"United States","count":"619 "}
+[producer] line  55 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"United Kingdom","DEST_COUNTRY_NAME":"United States","count":1970}
+[producer] line  56 -> flights.raw: {"ORIGIN_COUNTRY_NAME":"United Kingdom","DEST_COUNTRY_NAME":"United States","count":-1970}
+[producer] sent=56 delivered=56 failed=0 topic=flights.raw
+flights.raw:0:56
